@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e1014">
+  <title>Cieli di vicoli — Vicoli Composer</title>
+  <meta name="description" content="Le fotografie dei vicoli di Genova diventano segni di luce. Esplora 140 composizioni, tra ritratti, piazze e scorci della città.">
+  <link rel="canonical" href="https://nomeutentepippo.github.io/VicoliComposer-web/">
+  <meta property="og:title" content="Cieli di vicoli">
+  <meta property="og:description" content="Genova ricomposta con gli spicchi di cielo tra i suoi palazzi.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nomeutentepippo.github.io/VicoliComposer-web/">
+  <meta property="og:image" content="https://nomeutentepippo.github.io/VicoliComposer-web/opere/classica/notturno/via_xx-opere.jpg">
+  <meta property="og:image:alt" content="I portici luminosi di Via XX Settembre, nella finitura Notturno">
+  <link rel="icon" href="stemma.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="inizio">
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="#inizio"><img src="stemma.svg" alt="" width="34" height="38">Vicoli Composer</a>
+    <nav aria-label="Navigazione principale">
+      <a href="#galleria">Galleria</a><a href="#processo">Il processo</a><a href="#crediti">Crediti</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="titolo">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="kicker">Genova</p>
+          <h1 id="titolo">Cieli di <em>vicoli</em></h1>
+          <p class="lead">262 fotografie scattate dal basso nei vicoli di Genova. Gli spicchi di cielo tra i palazzi ridisegnano i luoghi e i volti della città.</p>
+          <a class="cta" href="#galleria">Esplora la galleria <svg aria-hidden="true" class="down"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="featured" role="group" aria-label="Opere in primo piano">
+          <button type="button" class="cover" aria-label="Apri Via XX Settembre">
+            <img id="featured-img" fetchpriority="high" src="opere/classica/notturno/via_xx-opere.jpg" alt="I portici di Via XX Settembre in luce dorata">
+          </button>
+          <div class="caption">
+            <div class="cover-name" aria-live="polite" aria-atomic="true">
+              <strong>Via XX Settembre</strong><span>Notturno</span>
+            </div>
+            <div class="arrows">
+              <button class="round back" aria-label="In primo piano, opera precedente"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              <button class="round next" aria-label="In primo piano, opera successiva"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="galleria" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="gallery-head">
+          <div class="title-row"><h2 id="gallery-title">La galleria</h2><p>14 soggetti <span>·</span> 140 opere</p></div>
+          <div class="filters">
+            <label class="picker"><span class="sr">Finitura della galleria</span>
+              <select id="finish" aria-label="Finitura della galleria"><option value="">Finiture miste</option></select>
+            </label>
+            <label class="picker"><span class="sr">Composizione della galleria</span>
+              <select id="mode" aria-label="Composizione della galleria"><option value="classica">Classica</option><option value="focus">Focus dettagli</option></select>
+            </label>
+          </div>
+        </div>
+        <p id="count" role="status" class="sr"></p>
+        <div id="grid"></div>
+        <noscript>Attiva JavaScript per esplorare le opere e confrontare le finiture.</noscript>
+      </div>
+    </section>
+    <section id="processo" aria-labelledby="process-title">
+      <div class="wrap method">
+        <div>
+          <p class="kicker">Il processo</p>
+          <h2 id="process-title">Dal cielo al <em>segno</em></h2>
+          <p>Nei vicoli di Genova basta alzare lo sguardo. Tra due cornicioni il cielo disegna una linea, a un incrocio si apre a ventaglio. Ogni fotografia offre un segno diverso.</p>
+          <p>Vicoli Composer separa il cielo dalle facciate e ne ricava una maschera. Poi ruota, ridimensiona e sovrappone le fotografie, facendo cadere gli spicchi di cielo dove il soggetto richiede luce.</p>
+          <p>La fotografia del soggetto guida la distribuzione della luce. Tutti i pixel dell’opera provengono dalle foto dei vicoli. Da vicino riaffiorano finestre, persiane e tetti.</p>
+        </div>
+        <figure>
+          <img src="opere/maschera.jpg" width="900" height="360" loading="lazy" alt="Una fotografia scattata dal basso, la maschera bianca del cielo e lo spicchio di luce isolato.">
+          <figcaption>Lo stesso incrocio, dalla fotografia al frammento di cielo.</figcaption>
+        </figure>
+      </div>
+      <div class="wrap technique">
+        <section>
+          <h3>Due modi di comporre</h3>
+          <p><b>Classica</b> lavora sull’intera immagine. <b>Focus dettagli</b> aggiunge un passaggio sulle zone scelte per ciascun soggetto, come il contorno degli occhi o la curva di un’arcata.</p>
+        </section>
+        <section>
+          <h3>Cinque finiture</h3>
+          <p>Dalla composizione di <b>Luce</b> nascono i toni caldi di <b>Rame</b>, il blu di <b>Cianotipia</b> e l’oro di <b>Notturno</b>. <b>Carta e inchiostro</b> usa invece fotografie più grandi e forme più semplici, in blu su avorio.</p>
+        </section>
+      </div>
+    </section>
+    <section id="crediti" aria-labelledby="credit-title">
+      <div class="wrap">
+        <h2 id="credit-title">Crediti</h2>
+        <details>
+          <summary>Riferimenti fotografici dei soggetti</summary>
+          <p>Le fotografie di riferimento sono state ritagliate, mascherate o convertite in guide di luminosità. I crediti e le licenze qui indicati riguardano le fotografie di partenza.</p>
+          <ul>
+            <li><b>La Lanterna, Piazza De Ferrari, Porto Antico, San Lorenzo, Il leone di San Lorenzo e Boccadasse</b> — fotografie originali del progetto.</li>
+            <li><b>Fabrizio De André</b> — <a href="https://commons.wikimedia.org/wiki/File:Fabrizio_De_Andr%C3%A8.jpg">Radiocorriere, n. 17 del 25 aprile 1971</a>, autore sconosciuto. Pubblico dominio secondo Wikimedia Commons.</li>
+            <li><b>Paolo Villaggio</b> — <a href="https://commons.wikimedia.org/wiki/File:Paolo_Villaggio.jpg">Elena Torre</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</li>
+            <li><b>Piazza Banchi</b> — <a href="https://commons.wikimedia.org/wiki/File:Front_facade_-_San_Pietro_in_Banchi_(Genoa)_-_DSC01238.JPG">Daderot</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</li>
+            <li><b>Piazza San Giorgio</b> — Stefano Goldberg / Publifoto Genova, tramite CCINice.</li>
+            <li><b>Genova dall’alto</b> — Italia.it / Shutterstock, 1410992927.</li>
+            <li><b>Piazza San Matteo</b> — La Voce di Genova.</li>
+            <li><b>Porta Soprana e Via XX Settembre</b> — anteprime da Google Immagini, autori non identificati.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap"><a class="brand" href="#inizio"><img src="stemma.svg" alt="" width="28" height="32">Vicoli Composer</a>
+      <a href="#inizio">Torna in alto <svg aria-hidden="true" class="up"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="viewer" aria-labelledby="work-title">
+    <div class="view">
+      <div class="bar">
+        <span id="number"></span>
+        <div class="switch" role="group" aria-label="Formato">
+          <button aria-pressed="true" value="opere">Opera</button><button aria-pressed="false" value="poster">Poster</button>
+        </div>
+        <button id="dismiss" class="round" autofocus aria-label="Chiudi"><svg aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="picture">
+        <button class="round back" aria-label="Soggetto precedente"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <a id="full" target="_blank" rel="noopener" title="Apri l’immagine in una nuova scheda">
+          <img id="big" alt="">
+          <svg aria-hidden="true"><use href="#expand"/></svg>
+        </a>
+        <button class="round next" aria-label="Soggetto successivo"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+      <div class="view-bottom">
+        <h2 id="work-title" aria-live="polite"></h2>
+        <div class="filters">
+          <label class="picker"><span class="sr">Finitura dell’opera</span><select id="single-finish" aria-label="Finitura dell’opera"></select></label>
+          <label class="picker"><span class="sr">Composizione dell’opera</span><select id="single-mode" aria-label="Composizione dell’opera"><option value="classica">Classica</option><option value="focus">Focus dettagli</option></select></label>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
