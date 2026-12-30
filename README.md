@@ -8,12 +8,24 @@ La galleria raccoglie **140 opere**. Per ciascuno dei 14 soggetti si possono con
 
 [![Via XX Settembre, finitura Notturno](opere/classica/notturno/via_xx-opere.jpg)](https://nomeutentepippo.github.io/VicoliComposer-web/#galleria)
 
+## [Come nasce un’opera](https://nomeutentepippo.github.io/VicoliComposer-web/#processo)
+
+Quattro filmati Full HD senza audio mostrano come le fotografie si sovrappongono fino a formare la Lanterna e il ritratto di Fabrizio De André. Ogni filmato riproduce la sequenza finale dell’opera nella finitura Luce.
+
+| Composizione | La Lanterna | Fabrizio De André | Infografica |
+| --- | --- | --- | --- |
+| Classica | [0:50](processo/classica/lanterna.mp4) | [1:23](processo/classica/de-andre.mp4) | [PDF di 3 pagine](processo/classica/metodo-classica.pdf) |
+| Focus dettagli | [0:58](processo/focus/lanterna.mp4) | [1:17](processo/focus/de-andre.mp4) | [PDF di 8 pagine](processo/focus/metodo-focus.pdf) |
+
+Le [infografiche](https://nomeutentepippo.github.io/VicoliComposer-web/#infografiche) si possono anche sfogliare sul sito. Usa le frecce per cambiare pagina, la lente per ingrandire e il tasto Esc per tornare alla galleria.
+
 ## Il sito
 
 GitHub Pages pubblica la radice del ramo `main`. Il sito è statico e si può aprire anche in locale tramite `index.html`. Le immagini di consultazione, gli stili, i caratteri e gli script sono inclusi nella repository.
 
 - `index.html` contiene la pagina, il racconto del processo e i crediti.
 - `app.js` elenca i soggetti, le finiture iniziali e la selezione di copertina.
+- `processo.js` gestisce il lettore video e le infografiche. I file sono organizzati per modalità in `processo/`.
 - `opere/<modalità>/<finitura>/` contiene le anteprime in versione opera e poster.
 - `fonts/` contiene Instrument Serif e DM Sans con le rispettive licenze SIL Open Font License.
 

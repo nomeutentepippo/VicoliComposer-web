@@ -16,19 +16,23 @@
   <link rel="icon" href="stemma.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script defer src="app.js?v=2"></script>
+  <script defer src="processo.js"></script>
 </head>
 <body id="inizio">
   <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
     <symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l14-8z" fill="currentColor" stroke-linejoin="round"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6 10h8m-4-4v8"/></symbol>
   </svg>
   <header class="wrap">
     <a class="brand" href="#inizio"><img src="stemma.svg" alt="" width="34" height="38">Vicoli Composer</a>
     <nav aria-label="Navigazione principale">
-      <a href="#galleria">Galleria</a><a href="#processo">Il processo</a><a href="#crediti">Crediti</a>
+      <a href="#galleria">Galleria</a><a href="#processo"><span class="long-name">Come nasce un’opera</span><span class="short-name">Il processo</span></a><a href="#crediti">Crediti</a>
     </nav>
   </header>
   <main>
@@ -75,10 +79,79 @@
       </div>
     </section>
     <section id="processo" aria-labelledby="process-title">
+      <div class="wrap">
+        <p class="kicker">Il processo</p>
+        <div class="process-heading">
+          <h2 id="process-title">Come nasce <em>un’opera</em></h2>
+          <a class="quiet-link" href="#infografiche">Vai alle infografiche <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <p class="process-lead">Dalla tela nera all’ultima fotografia. Segui la costruzione della Lanterna e del ritratto di Fabrizio De André, poi confronta le due versioni di ciascuna opera.</p>
+        <div class="cinema">
+          <div class="screen">
+            <video id="film" controls playsinline preload="none" width="1920" height="1080"
+              src="processo/classica/lanterna.mp4" poster="processo/classica/lanterna.jpg"
+              aria-label="La Lanterna · Classica" aria-describedby="film-description">Usa i collegamenti ai quattro video per aprirli direttamente.</video>
+            <button type="button" class="play-film" aria-label="Riproduci La Lanterna · Classica" hidden>
+              <svg aria-hidden="true"><use href="#play"/></svg>
+            </button>
+          </div>
+          <div class="playlist" role="group" aria-label="Scegli un video">
+            <a href="processo/classica/lanterna.mp4" aria-current="true">
+              <img src="opere/classica/luce/lanterna-opere.jpg" alt="" loading="lazy">
+              <span><strong>La Lanterna</strong><small>Classica</small></span><time datetime="PT50S">0:50</time>
+            </a>
+            <a href="processo/focus/lanterna.mp4">
+              <img src="opere/focus/luce/lanterna-opere.jpg" alt="" loading="lazy">
+              <span><strong>La Lanterna</strong><small>Focus dettagli</small></span><time datetime="PT58S">0:58</time>
+            </a>
+            <a href="processo/classica/de-andre.mp4">
+              <img src="opere/classica/luce/de_andre-opere.jpg" alt="" loading="lazy">
+              <span><strong>Fabrizio De André</strong><small>Classica</small></span><time datetime="PT1M23S">1:23</time>
+            </a>
+            <a href="processo/focus/de-andre.mp4">
+              <img src="opere/focus/luce/de_andre-opere.jpg" alt="" loading="lazy">
+              <span><strong>Fabrizio De André</strong><small>Focus dettagli</small></span><time datetime="PT1M17S">1:17</time>
+            </a>
+          </div>
+        </div>
+        <div class="film-note">
+          <p id="film-description" aria-live="polite">La Lanterna · Classica</p>
+          <span>Full HD · Senza audio</span>
+          <a class="quiet-link" id="open-film" href="processo/classica/lanterna.mp4" target="_blank" rel="noopener">Apri video <svg aria-hidden="true"><use href="#expand"/></svg></a>
+        </div>
+        <p id="film-status" role="status"></p>
+        <p class="sequence">A sinistra appare la fotografia del vicolo, a destra il suo contributo all’opera. Ogni video ripercorre la sequenza finale nella finitura Luce. In Focus dettagli puoi seguire anche le rifiniture delle singole zone.</p>
+        <section id="infografiche" aria-labelledby="guides-title">
+          <h3 id="guides-title">Le infografiche</h3>
+          <div class="guides">
+            <article>
+              <h4>Classica</h4>
+              <p>Come si sceglie uno spicchio di cielo e si misura la luce che aggiunge alla composizione.</p>
+              <a class="sheet" href="processo/classica/metodo-classica.pdf" data-guide="classica" aria-label="Sfoglia l’infografica Classica">
+                <img loading="lazy" decoding="async" width="2977" height="2105" src="processo/classica/metodo-classica-1.png" alt="Dai vicoli al soggetto. Le sei fasi della composizione classica.">
+                <span>Sfoglia 3 pagine <svg aria-hidden="true"><use href="#expand"/></svg></span>
+              </a>
+              <a class="quiet-link pdf" href="processo/classica/metodo-classica.pdf" download aria-label="Scarica PDF Classica, 6,2 MB">
+                <svg aria-hidden="true"><use href="#download"/></svg> Scarica PDF <small>6,2 MB</small>
+              </a>
+            </article>
+            <article>
+              <h4>Focus dettagli</h4>
+              <p>Come si rifiniscono occhi, archi e profili. Le mappe mostrano le zone scelte per tutti i 14 soggetti.</p>
+              <a class="sheet" href="processo/focus/metodo-focus.pdf" data-guide="focus" aria-label="Sfoglia l’infografica Focus dettagli">
+                <img loading="lazy" decoding="async" width="2977" height="2105" src="processo/focus/metodo-focus-1.png" alt="La precisione, dove serve. Le sei fasi di Focus dettagli.">
+                <span>Sfoglia 8 pagine <svg aria-hidden="true"><use href="#expand"/></svg></span>
+              </a>
+              <a class="quiet-link pdf" href="processo/focus/metodo-focus.pdf" download aria-label="Scarica PDF Focus dettagli, 14,2 MB">
+                <svg aria-hidden="true"><use href="#download"/></svg> Scarica PDF <small>14,2 MB</small>
+              </a>
+            </article>
+          </div>
+        </section>
+      </div>
       <div class="wrap method">
         <div>
-          <p class="kicker">Il processo</p>
-          <h2 id="process-title">Dal cielo al <em>segno</em></h2>
+          <h3>Dal cielo al <em>segno</em></h3>
           <p>Nei vicoli di Genova basta alzare lo sguardo. Tra due cornicioni il cielo disegna una linea, a un incrocio si apre a ventaglio. Ogni fotografia offre un segno diverso.</p>
           <p>Vicoli Composer separa il cielo dalle facciate e ne ricava una maschera. Poi ruota, ridimensiona e sovrappone le fotografie, facendo cadere gli spicchi di cielo dove il soggetto richiede luce.</p>
           <p>La fotografia del soggetto guida la distribuzione della luce. Tutti i pixel dell’opera provengono dalle foto dei vicoli. Da vicino riaffiorano finestre, persiane e tetti.</p>
@@ -124,6 +197,24 @@
       <a href="#inizio">Torna in alto <svg aria-hidden="true" class="up"><use href="#arrow"/></svg></a>
     </div>
   </footer>
+  <dialog id="reader" aria-labelledby="guide-title">
+    <div class="reader-layout">
+      <div class="reader-top">
+        <h2 id="guide-title"></h2>
+        <a class="round" id="reader-download" download aria-label="Scarica l’infografica in PDF" title="Scarica PDF"><svg aria-hidden="true"><use href="#download"/></svg></a>
+        <button class="round" id="zoom-page" aria-label="Ingrandisci pagina" title="Ingrandisci pagina" aria-pressed="false"><svg aria-hidden="true"><use href="#zoom"/></svg></button>
+        <button class="round" id="close-reader" autofocus aria-label="Chiudi l’infografica"><svg aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="page-scroll" tabindex="0" role="region" aria-label="Pagina dell’infografica">
+        <img id="page-image" alt="" width="2977" height="2105">
+      </div>
+      <div class="reader-nav">
+        <button class="round back" aria-label="Pagina precedente"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <p id="page-count" aria-live="polite" aria-atomic="true"></p>
+        <button class="round next" aria-label="Pagina successiva"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </dialog>
   <dialog id="viewer" aria-labelledby="work-title">
     <div class="view">
       <div class="bar">
