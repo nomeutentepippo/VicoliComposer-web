@@ -4,7 +4,9 @@
 
 Vicoli Composer ricompone luoghi e volti di Genova con gli spicchi di cielo fotografati dal basso nei vicoli della città. Il progetto parte da un archivio di 262 fotografie.
 
-La galleria raccoglie **140 opere**. Per ciascuno dei 14 soggetti si possono confrontare cinque finiture e due modalità di composizione. Nel visore, **Opera** mostra l’immagine intera e **Poster** la presenta con la sua impaginazione tipografica. Le frecce della tastiera cambiano soggetto mantenendo le impostazioni del visore. Esc riporta alla pagina.
+La galleria raccoglie **230 opere**. Per ciascuno dei 23 soggetti si possono confrontare cinque finiture e due modalità di composizione. Nel visore, **Opera** mostra l’immagine intera e **Poster** la presenta con la sua impaginazione tipografica. Le frecce della tastiera cambiano soggetto mantenendo le impostazioni del visore. Esc riporta alla pagina.
+
+[I nove nuovi soggetti](https://nomeutentepippo.github.io/VicoliComposer-web/#novita) comprendono la vecchia gru, l’angelo di Staglieno, il mortaio, San Fruttuoso di notte, Niccolò Paganini, il Forte Diamante visto dall’alto, l’ascensore di Castelletto, le barche di Camogli e il Cristo degli Abissi.
 
 [![Via XX Settembre, finitura Notturno](opere/classica/notturno/via_xx-opere.jpg)](https://nomeutentepippo.github.io/VicoliComposer-web/#galleria)
 
@@ -29,4 +31,4 @@ GitHub Pages pubblica la radice del ramo `main`. Il sito è statico e si può ap
 - `opere/<modalità>/<finitura>/` contiene le anteprime in versione opera e poster.
 - `fonts/` contiene Instrument Serif e DM Sans con le rispettive licenze SIL Open Font License.
 
-[Crediti e riferimenti fotografici](https://nomeutentepippo.github.io/VicoliComposer-web/#crediti)
+[Crediti e immagini di riferimento](https://nomeutentepippo.github.io/VicoliComposer-web/#crediti)

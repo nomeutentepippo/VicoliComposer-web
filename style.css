@@ -91,6 +91,9 @@ nav a:hover, footer a:hover { color: var(--gold) }
 .title-row { gap: 24px; align-items: baseline }
 .title-row p, figcaption, .label small { color: var(--muted); font-size: 14px }
 .title-row span, .label small span { margin-inline: 3px }
+.title-row a { text-decoration: underline; text-underline-offset: 3px }
+.title-row a:hover { color: var(--gold) }
+#novita { scroll-margin-top: 24px }
 .filters { gap: 12px }
 .picker { position: relative; display: block }
 .picker::after { content: ''; position: absolute; width: 7px; height: 7px; border: solid currentColor; border-width: 0 1.3px 1.3px 0; right: 20px; top: calc(50% - 6px); transform: rotate(45deg); pointer-events: none }
